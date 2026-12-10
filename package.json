@@ -1,0 +1,13 @@
+{
+  "name": "ai-smis-root",
+  "version": "1.0.0",
+  "description": "Stock Market Intelligence System (AI-SMIS) - Institutional Equities Analytics",
+  "private": true,
+  "scripts": {
+    "start": "start_dev.bat",
+    "dev": "powershell -ExecutionPolicy Bypass -File .\\start_dev.ps1",
+    "build": "npm --prefix frontend run build",
+    "backend": "backend\\venv\\Scripts\\python.exe backend\\run.py",
+    "frontend": "npm --prefix frontend run dev"
+  }
+}
